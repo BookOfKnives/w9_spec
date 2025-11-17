@@ -1,15 +1,13 @@
 <script>
-  import fakedData from '../database/FakedData.svelte'
-
+import { randomPersonProduct } from '../database/FakerDB.svelte.js' 
   let string = "DataDisplay online."
    console.log(string)
-   console.log("faker data:")
 
-   console.log(fakedData)
+   
 </script>
 
 <h2>HTML Table</h2>
-
+<p>{randomPersonProduct.fullName}</p>
 <table>
     <thead></thead>
     <tbody>
