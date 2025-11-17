@@ -1,5 +1,6 @@
 <script>
-  import DataDisplay from './lib/dataDisplay.svelte';
+  import DataDisplay from './lib/DataDisplay.svelte';
+
 </script>
 
 <main>
