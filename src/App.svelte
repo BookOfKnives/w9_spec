@@ -1,6 +1,6 @@
 <script>
   import DataDisplay from './lib/DataDisplay.svelte';
-  import FakerDB from './database/FakerDB.svelte';
+  //import FakerDB from './database/FakerDB.svelte';
 //1711 2025
 //11:28
 
@@ -14,7 +14,8 @@
   </div>
   <h1>It's a great app.</h1>
   <DataDisplay />
-  <FakerDB />
+  <!-- 
+  <FakerDB /> -->
 
 
   <p>
