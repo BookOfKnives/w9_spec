@@ -4,10 +4,13 @@
 <!-- arrayet med navne er et state object for svelte. -->
 <script>
 
-    import { randomPersonProduct } from '../database/FakerDB.svelte.js'
+    import { randomUsers } from '../database/FakerDB.svelte.js'
 
 console.log("test -- dbtreamtnt.svelte")
-console.log(randomPersonProduct)
+console.log(randomUsers)
+console.log(randomUsers[1])
+console.log(randomUsers[1]['username'])
+
  
 </script>
 

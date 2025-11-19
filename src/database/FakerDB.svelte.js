@@ -18,7 +18,7 @@ function createRandomUser() {
         birthdate: faker.date.birthdate(),
     }
 }
-export const randomUsers = faker.helpers.multiple(createRandomUser, {count: 5,})
+export const randomUsers = $state(faker.helpers.multiple(createRandomUser, {count: 5,}))
 // console.log(randomPersonProduct)
 // console.log("random users:")
 // console.log(randomUsers[1]['username'])
